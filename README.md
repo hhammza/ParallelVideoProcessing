@@ -4,7 +4,7 @@ High-Performance Parallel Video Engine
 ![Architecture](https://img.shields.io/badge/Architecture-Zero--Copy%20Shared%20Memory-green)
 ![GUI](https://img.shields.io/badge/GUI-CustomTkinter-purple)
 
-**LuminaFlow** is a research-grade video processing framework designed to bypass the Global Interpreter Lock (GIL) in Python. By utilizing **multiprocessing** with a **Zero-Copy Shared Memory Ring Buffer**, it achieves real-time parallelism for CPU-intensive computer vision tasks.
+This is a research-grade video processing framework designed to bypass the Global Interpreter Lock (GIL) in Python. By utilizing **multiprocessing** with a **Zero-Copy Shared Memory Ring Buffer**, it achieves real-time parallelism for CPU-intensive computer vision tasks.
 
 ---
 
