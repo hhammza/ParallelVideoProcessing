@@ -77,7 +77,7 @@ This is a research-grade video processing framework designed to bypass the Globa
 ## 📂 Project Structure
 
 ```text
-LuminaFlow/
+parallelVideoProcessing/
 │
 ├── core/
 │   ├── engine.py          # Main Orchestrator (Process Management)
