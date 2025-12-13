@@ -1,4 +1,4 @@
-# LuminaFlow | High-Performance Parallel Video Engine
+High-Performance Parallel Video Engine
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
 ![Architecture](https://img.shields.io/badge/Architecture-Zero--Copy%20Shared%20Memory-green)
